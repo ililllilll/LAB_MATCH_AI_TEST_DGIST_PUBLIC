@@ -1,0 +1,24 @@
+{
+  "bm25PolicyModified": false,
+  "graduateEntry": "graduate/field/index.html",
+  "graduateModes": [
+    "FIELD_SELECTION",
+    "DIRECT_RESEARCH_CONTENT_SEARCH"
+  ],
+  "removedPaths": [
+    "graduate/index.html",
+    "graduate/dgist/",
+    "graduate/kaist/",
+    "graduate/postech/",
+    "graduate/snu/"
+  ],
+  "schemaVersion": "PHASE08B_PRODUCT_DISCOVERY_CONTRACT_V1",
+  "schoolDiscoveryRoutes": [],
+  "topLevelServices": [
+    "GRADUATE_LAB_DISCOVERY",
+    "INTERNSHIP"
+  ],
+  "universityFilterRetained": true,
+  "universityMetadataRetained": true,
+  "visibleBrowseTaxonomyModified": false
+}

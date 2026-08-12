@@ -1,0 +1,292 @@
+{
+  "fileCount": 57,
+  "files": [
+    {
+      "bytes": 0,
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3497,
+      "path": "analytics.js",
+      "sha256": "997b3c919058f3060f04c0483abf960d3aafbcb4648ea4dfc88d28ca321cb5d5"
+    },
+    {
+      "bytes": 4530,
+      "path": "CONFIRMED_FALSE_POSITIVE_PATH_BLOCKLIST_11_V1.json",
+      "sha256": "fbebf49bf0e9ea480e0ec74b736cc2f27aad0247cbaedff29ca4f3ab746fb0d4"
+    },
+    {
+      "bytes": 1368,
+      "path": "CONFIRMED_PATH_BLOCKLIST_11_REPORT_KO.md",
+      "sha256": "2d2826a4b91731dd8ca6a5f8200df05355f950d4560ce7ca009ad75bacad9581"
+    },
+    {
+      "bytes": 5008,
+      "path": "data-policy.html",
+      "sha256": "45c982a46600323f8a5df7af262d7f73e1300e7c47a906a7d4c7aceee7f03244"
+    },
+    {
+      "bytes": 1711,
+      "path": "DEPLOYMENT_INFO.json",
+      "sha256": "928c10b105b49523d424d14a2b5351f487e5dea7b417ef0e0f96c70a3c09d0d3"
+    },
+    {
+      "bytes": 1438,
+      "path": "DIRECT_SEARCH_P1R2_DEPLOY_REPORT_KO.md",
+      "sha256": "a0616a4f9376bda158ee10a4797ee61f644ee8374a84db73c27746e9923f36b5"
+    },
+    {
+      "bytes": 163,
+      "path": "favicon.ico",
+      "sha256": "fd4729ccf15dcf7703bd45622ee7d78a71f6cdef538df8ebc1ab6ea09a511655"
+    },
+    {
+      "bytes": 986,
+      "path": "GITHUB_PAGES_UPLOAD_INSTRUCTIONS_KO.txt",
+      "sha256": "8db8b5d33d8954501353935fdaf618435d3d13ac8bf2f6aa61b7666f0c29302d"
+    },
+    {
+      "bytes": 20852,
+      "path": "graduate/assets/css/graduate.css",
+      "sha256": "1699a10c30b00f3f4b4915b4240a730f68d957a59890c36b7a19bc16adc30ec8"
+    },
+    {
+      "bytes": 62164,
+      "path": "graduate/assets/js/graduate-app.js",
+      "sha256": "26f444437338e8e1c7561e319750ccc18aa8b0981dc315e39a24123112e88f0f"
+    },
+    {
+      "bytes": 3538,
+      "path": "graduate/assets/js/runtime-loader.js",
+      "sha256": "4ac01f1944b37196908b7054b2398314f740404c1087babbd692882deaabcd8c"
+    },
+    {
+      "bytes": 34483,
+      "path": "graduate/assets/js/search-core.js",
+      "sha256": "92bc3eff9c0662a0a68de7ecabdb610cd6c8c6da3c568b4c75e908894448ef60"
+    },
+    {
+      "bytes": 819,
+      "path": "graduate/assets/js/search-worker.js",
+      "sha256": "0af4051ad4e64e31b27ac8feca48ec80ea89cff34a2b69a0cb2a5510576ede45"
+    },
+    {
+      "bytes": 35225,
+      "path": "graduate/assets/runtime/abbreviation-lookup.json",
+      "sha256": "744bb80c787fc44870af09b1239d89e6d75b1ae8d89539a7fadb1d8e35f97144"
+    },
+    {
+      "bytes": 911803,
+      "path": "graduate/assets/runtime/ambiguity-lookup.json",
+      "sha256": "cba5919d1c5cd8ad26150dfd5bb314bd00a99d3b9d422c7ccf8c8e119a034b9a"
+    },
+    {
+      "bytes": 19784,
+      "path": "graduate/assets/runtime/banner-config.json",
+      "sha256": "2a383976e68e5fdb951dd60b02a1ee59c2fc61c0fe201c6927755613d8e42375"
+    },
+    {
+      "bytes": 5093658,
+      "path": "graduate/assets/runtime/browse-taxonomy-v3-professor-map.json",
+      "sha256": "0882afd83ec66d8d5df9fe7d4089401456d438f6448109dea6784f5563398d30"
+    },
+    {
+      "bytes": 183663,
+      "path": "graduate/assets/runtime/browse-taxonomy-v3.json",
+      "sha256": "09b0ce80fd7889804785045398a9b6af9bd686a0f628a4329b81d344354533b0"
+    },
+    {
+      "bytes": 7733,
+      "path": "graduate/assets/runtime/component-manifest.json",
+      "sha256": "4870e351f9afbdd866e5929d55f682c6c6b2c00b312059361e975113c1798ca0"
+    },
+    {
+      "bytes": 329367,
+      "path": "graduate/assets/runtime/dgist-professor-enrichment.json",
+      "sha256": "4b50d5de3fe038b44f38d45c9156d59f3fa4c2abb9586b70eb89ab459d0f0902"
+    },
+    {
+      "bytes": 1260108,
+      "path": "graduate/assets/runtime/direct-display-provenance.json",
+      "sha256": "76c166f63626b9e05c2a44e8bbf647123bfd3aedb898e5f47925262297bee092"
+    },
+    {
+      "bytes": 2842,
+      "path": "graduate/assets/runtime/direct-p1r2-config.json",
+      "sha256": "c502e91d2d88028fc8904c0433d3a157f49fe13b0659925982cebeb3b717a297"
+    },
+    {
+      "bytes": 386386,
+      "path": "graduate/assets/runtime/direct-taxonomy-membership-provenance.json",
+      "sha256": "1651b25bf159563c92dfb619207e945522db9b343cffed181032934dc02bf636"
+    },
+    {
+      "bytes": 4317753,
+      "path": "graduate/assets/runtime/display-records.json",
+      "sha256": "011d4c9309787dcece2673326dbfde9b80ac7e935bdb9c002521832201e071c3"
+    },
+    {
+      "bytes": 30345,
+      "path": "graduate/assets/runtime/document-dictionary.json",
+      "sha256": "601c655d0fd560c61023aa9d10f0b7fe11f37eb1cc1e2d5011cb02208ca71346"
+    },
+    {
+      "bytes": 5862334,
+      "path": "graduate/assets/runtime/exact-phrase-lookup.json",
+      "sha256": "a6bfb8d32b19a3d496fd3bfbedefafa09b9fd9cbe96ad5557c4826f0cb2853ca"
+    },
+    {
+      "bytes": 1764,
+      "path": "graduate/assets/runtime/field-registry.json",
+      "sha256": "ff33fd19552af8155cf06513870a77961cda956d765e792b099bc0740f054add"
+    },
+    {
+      "bytes": 23036,
+      "path": "graduate/assets/runtime/filter-indexes.json",
+      "sha256": "36edcd7d4b34b461708188fce793e563696dafe12c1e1890ae0f781bef313568"
+    },
+    {
+      "bytes": 3068851,
+      "path": "graduate/assets/runtime/global-concept-lookup.json",
+      "sha256": "81607242f248489c0cb8747b22c936078714475e7af40e3f889fa86e02b0f0f8"
+    },
+    {
+      "bytes": 602671,
+      "path": "graduate/assets/runtime/global-concept-postings.json",
+      "sha256": "20edccf1cbee0a676b72a15b23d045d5a129f9c05db19f682e9406e4fb14f622"
+    },
+    {
+      "bytes": 7307443,
+      "path": "graduate/assets/runtime/lexicon-provenance.json",
+      "sha256": "4c4580dbf688e68ee64b2713a130d7251b0141d785b10346ee7569e7fc59f83c"
+    },
+    {
+      "bytes": 750,
+      "path": "graduate/assets/runtime/metadata.json",
+      "sha256": "88c86adacf35479f08fd17918ac6a7045aa9f69a8b9b8c0340bdef3b03417c31"
+    },
+    {
+      "bytes": 397195,
+      "path": "graduate/assets/runtime/postings-00.json",
+      "sha256": "662e2b01b62ede4c93cac8220eb575fa90e4b9296e463a8804a1d993b3576c81"
+    },
+    {
+      "bytes": 396701,
+      "path": "graduate/assets/runtime/postings-01.json",
+      "sha256": "056565e0644a9ed29f3cd7fb284aea983a1594586577efe01b0ca25131b93e5a"
+    },
+    {
+      "bytes": 429855,
+      "path": "graduate/assets/runtime/postings-02.json",
+      "sha256": "4bb804670732d646b19111212dbdff18b316023191b76deff86a284fc7b749b1"
+    },
+    {
+      "bytes": 416574,
+      "path": "graduate/assets/runtime/postings-03.json",
+      "sha256": "7c9feedcfb6cdf0c2b7af1bdb4671425e2a6be94d1f0e75d90d323d280f617c6"
+    },
+    {
+      "bytes": 419718,
+      "path": "graduate/assets/runtime/postings-04.json",
+      "sha256": "5b89cdf8ed4daad4a61d9e388d56019479f2f4ec96441e3153119b2817d9e144"
+    },
+    {
+      "bytes": 417145,
+      "path": "graduate/assets/runtime/postings-05.json",
+      "sha256": "c1864103ed8b352381deb0b6bd6b338fcc4129d8b5440f4a403fe4b3cc9ab82c"
+    },
+    {
+      "bytes": 432057,
+      "path": "graduate/assets/runtime/postings-06.json",
+      "sha256": "16604d59ecafe094d234cbe076068c21f9ccb8ba44245f3a64b72dae0011148d"
+    },
+    {
+      "bytes": 410259,
+      "path": "graduate/assets/runtime/postings-07.json",
+      "sha256": "7b1620305da2389cae9fc3678c6f35f2cfcb061a00b9efcf8c1220064809a094"
+    },
+    {
+      "bytes": 8527288,
+      "path": "graduate/assets/runtime/professor-documents.json",
+      "sha256": "1ab18834945e4ab677e9a35035e7a7a357c2485bed96036f00f401473e75cf6f"
+    },
+    {
+      "bytes": 54834,
+      "path": "graduate/assets/runtime/professor-name-lookup.json",
+      "sha256": "8dc552d2b5fdbda5cd87ab68272b2bab2cede8578fae2dc9391c5778163e0fae"
+    },
+    {
+      "bytes": 464,
+      "path": "graduate/assets/runtime/recovery-config.json",
+      "sha256": "08229cd0612340ef4145676832114e4d0867e5cdceb0e073d98de0e174e280f9"
+    },
+    {
+      "bytes": 970645,
+      "path": "graduate/assets/runtime/safe-spacing-lookup.json",
+      "sha256": "c47c45683c3830744c12255780e11269b4f75b87c77af30938ea59948020e322"
+    },
+    {
+      "bytes": 916,
+      "path": "graduate/assets/runtime/scorer-config.json",
+      "sha256": "f77c922a6bf61494d68e56a768716d998d5d5a77ebaf0146c38adfd95197d9ef"
+    },
+    {
+      "bytes": 257106,
+      "path": "graduate/assets/runtime/taxonomy-runtime.json",
+      "sha256": "4a14cf2f003580add458e7ec53479039226d0ec4895f7d123d7362460d449207"
+    },
+    {
+      "bytes": 315,
+      "path": "graduate/assets/runtime/tier-config.json",
+      "sha256": "940391de1dc68a60fddec26ca066b84c733aee2d67344d04c599acf3cc01fdae"
+    },
+    {
+      "bytes": 444623,
+      "path": "graduate/assets/runtime/token-dictionary.json",
+      "sha256": "ad9516ee9aecbb36ed1fa9d09814cd0ad2c2972b403f1f5290c906013ad4f0e8"
+    },
+    {
+      "bytes": 1751,
+      "path": "graduate/field/index.html",
+      "sha256": "7b5f28a3be5e255fd0050e813ea101c760687a376e92f5725301c780f5a2f246"
+    },
+    {
+      "bytes": 5246,
+      "path": "index.html",
+      "sha256": "5528203067d3845185d5f74f2a31ef5eb8d027fd3e5dcb69989a69ae81afdd33"
+    },
+    {
+      "bytes": 43192,
+      "path": "intern/app.js",
+      "sha256": "3a59fd2a6bc89df48f7591462ddf49f347034ac10bcf49dafa60b169f181f302"
+    },
+    {
+      "bytes": 431388,
+      "path": "intern/data.js",
+      "sha256": "cb7e8a27cccb0865af5333df53e5cb35a2d5a88700a17583cb3ef3b5e6c7130a"
+    },
+    {
+      "bytes": 21516,
+      "path": "intern/index.html",
+      "sha256": "89f8ede65e355a5044a7594b97daf439caa90a9d379b0c4919c86a1e4679275a"
+    },
+    {
+      "bytes": 8111,
+      "path": "privacy-consent.js",
+      "sha256": "0d64fda334f5ff9b41e4b8a689689df8ea096f771aee9fa1de5c2c2e5af1bf0e"
+    },
+    {
+      "bytes": 5510,
+      "path": "privacy.html",
+      "sha256": "02b1fccb483bdaa62327869fbe1b3d5f5fa437ff13e113df87ae555cc88f0f49"
+    },
+    {
+      "bytes": 619,
+      "path": "PRODUCT_DISCOVERY_CONTRACT.json",
+      "sha256": "4e18433d5d1a5f2bef971c2594f5e01b0123bf41f434ef420f9c73f9d7a6c8f5"
+    }
+  ],
+  "manifestPolicy": "SELF_EXCLUDED_CANONICAL_FILE_INVENTORY",
+  "packageVersion": "PHASE06_BM25_PLUS_DIRECT_SEARCH_STATIC_CANDIDATE_REPAIR_V2"
+}
